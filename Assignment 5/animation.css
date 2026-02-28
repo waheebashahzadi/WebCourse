@@ -1,0 +1,56 @@
+body{
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+.box{
+    width:150px;
+    height:150px;
+    background: blue;
+    animation: colorChange 2s infinite;
+}
+
+@keyframes colorChange{
+    from{
+        background-color: yellow;
+    }
+    to{
+         background-color: green;
+    }
+}
+.box2{
+    width:150px;
+    height:150px;
+    background-color: palevioletred;
+    position: relative;
+    animation: moveBox 3s infinite;
+}
+
+@keyframes moveBox{
+    from{
+        left:0px;
+        background: palevioletred;
+    }
+    to{
+        left:300px;
+        background: purple;
+    }
+}
+.box3{
+    width:150px;
+    height:150px;
+    background: rgb(231, 4, 80);
+    animation: transformBox 2s infinite;
+}
+
+@keyframes transformBox{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

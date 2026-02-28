@@ -1,0 +1,23 @@
+
+html {
+    font-size: 16px;   /* root */
+}
+
+div {
+    font-size: 20px;  /* parent */
+
+}
+
+.rem {
+    font-size: 2rem;  /* rem=root size ---->//2 * 16px= 32px*/
+
+}
+
+.em {
+    font-size: 1.5em;   /* em=parent size ----->//1.5 * 20px =30px */
+}
+
+.percent {
+    font-size: 150%;    /* %=% of parent size ---->//150% of 20=30px */
+}
+

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Student Registration Form</title>
+        <link rel="icon" href="student.png">
+    </head>
+    <body>
+        <h2>Student Rgistration Form</h2>
+        <form action="submit.html" >
+
+        <label for="st_name">Name:</label>
+        <input type="text" id="st_name" name="st_name"/><br><br>
+
+        <label for="ft_name">Father Name:</label>
+        <input type="text" id="ft_name" name="ft_name"/><br><br>
+
+        <label for="gen">Gender:</label>
+        <input type="radio" id="gen" name="gen" value="MALE" >Male
+        <input type="radio" id="gen" name="gen" value="FEMALE" >Female<br><br>
+
+        <label for="st_cont#">Contact#</label>
+        <input type="tel" id="st_cont#" name="st_cont#"/><br><br>
+
+        <label for="address">Address:</label>
+        <textarea type="text" id="address" name="address" ></textarea><br><br>
+
+        <label for="program">Select Program:</label>
+        <select name="program">
+            <option value="BSCS">BSCS</option>
+            <option value="BSIT">BSIT</option>
+            <option value="BSAI">BSAL</option>
+            <option value="BSSE">BSSE</option>
+        </select><br><br>
+
+        <label for="st_email">Email:</label>
+        <input type="email" id="st_email" name="st_email"/><br><br>
+
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="st_pass"/><br><br>
+
+        <input type="submit" value="Register">
+    </form> 
+   </body>
+</html>

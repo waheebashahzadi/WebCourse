@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Tasks</title>
+
+    <!-- Task 2: External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        /* Task 1: Intro */
+        h1 {
+            color: blue;
+        }
+
+        p {
+            color: green;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+        }
+
+        /* Task 3: Specificity */
+       
+        .paraClass {
+            color: blue;
+        }
+
+        #paraId {
+            color: green;
+        }
+
+        /* Task 6: vw & vh */
+        .full_screen{
+            width: 100vw;
+            height: 100vh;
+            background-color: lightblue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Task 7: Background */
+        .back_ground{
+            width: 300px;
+            height: 200px;
+            background-color: yellow;
+            background-image: url("image.png");
+            background-repeat: no-repeat;
+           
+        }
+
+        /* Task 8: Borders */
+        .solid{
+            border: 2px solid red;
+            border-radius: 10px;
+        }
+
+        .dashed{
+            border: 2px dashed blue;
+        }
+
+        .dotted{
+            border: 2px dotted green;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>
+       This is Heading 1.
+    </h1><br>
+
+    <p>
+        This is Paragraph.
+    </p><br>
+
+    <button>
+        This is Button.
+    </button><br>
+
+    <button style="background-color:red; color:white;">   <!----inline css-->
+        Inline Button
+    </button><br>
+
+     <!---Task 3: Specificity-->
+    <p id="paraId" class="paraClass">
+        Specificity Paragraph
+    </p>
+
+     <!---Task 5: Font Sizes-->
+    <div class="font_size">
+    <p class="px">
+        PX Text
+    </p>
+    <p class="percent">
+        Percent Text
+    </p>
+    <p class="em">
+        EM Text
+    </p>
+    <p class="rem">
+        REM Text
+    </p>
+    </div>
+
+   <!-- Task 6 : screen-->
+    <div class="full_screen">
+        100vw & 100vh
+    </div><br>
+
+    <!-- Task 7:back ground -->
+    <div class="back_ground">
+
+    </div>
+
+     <!-- Task 8: button styling -->
+
+    <button class="solid">
+        Solid
+    </button>
+
+    <button class="dashed">
+        Dashed
+    </button><br>
+
+    <button class="dotted">
+        Dotted
+    </button><br>
+
+</body>
+</html>

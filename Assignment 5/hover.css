@@ -1,0 +1,65 @@
+body{
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+button{
+    background: purple;
+    color: white;
+    padding: 20px 20px;
+    border-color:purple ;
+    border-radius: 10px;
+
+}
+
+button:hover{
+    background: pink;
+}
+.card{
+    width:200px;
+    height:150px;
+    background:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px;
+    transform: translateY(10px);
+
+}
+
+.card:hover{
+   
+    box-shadow: 0px 10px 20px gray;
+    background-color: lightcoral;
+    transform:rotate(30deg);
+    transition:0.3s; 
+}
+.box{
+    width:100px;
+    height:100px;
+    background:blue;
+    transition:0.5s;
+}
+
+.box:hover{
+   
+    transform: scale(1.4);
+}
+.rectangle{
+    width:150px;
+    height:150px;
+    background: blue;
+    animation: colorChange 2s infinite;
+}
+
+@keyframes colorChange{
+    from{
+        background: blue;
+    }
+    to{
+        background: red;
+    }
+}
