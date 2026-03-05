@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="signup.css">
+    <title>Signup</title>
+
+ 
+</head>
+<body>
+     <div class="uper">TECH_LOG
+        <div class="home"><a href="index.html"><i style="color: #00d4ff "class="fa-solid fa-house"></i></a></div>
+    </div>
+   <div class="neechy">
+    <div class="Signup-box">
+       <h2 style="font-size:2.5rem">Signup</h2>
+        <form onsubmit="createAccount(event)">
+            <input type="text" class="input-field" placeholder="Username" required>
+            <input type="email" class="input-field" placeholder="Email Address" required>
+            <input type="password" class="input-field" placeholder="Password" required>
+            <input type="password" class="input-field" placeholder="Confirm Password" required>
+           <button type="submit" class="Signup-btn">Create Account</button>
+        </form>
+
+        <div class="login">
+            <a href="login.html">Go to login</a>
+        </div>
+    </div>
+    </div>
+
+<script>
+function createAccount(event)
+{
+    event.preventDefault(); 
+
+    alert("Account Created Successfully");
+
+    window.location.href="login.html";
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="navbar.css">
+    <title>Responsive Topbar Menu</title>
+    </head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">TECH_LOG</div>
+        
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="signup.html">Signup</a></li>
+        </ul>
+
+        <div class="menu-icon" id="openMenu">☰</div>
+    </nav>
+
+    <div class="topbar-menu" id="mobileMenu">
+        <span class="close-btn" id="closeMenu">✖</span>
+        <ul class="topbar-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+             <li><a href="signup.html">Signup</a></li>
+        </ul>
+    </div>
+
+    <div style="padding: 100px 20px; text-align: center; color:azure">
+        <h2>Check on Mobile View!</h2>
+    </div>
+
+    <script>
+        const openBtn = document.getElementById('openMenu');
+        const closeBtn = document.getElementById('closeMenu');
+        const menu = document.getElementById('mobileMenu');
+
+        // Toggle classes
+        openBtn.onclick = () => menu.classList.add('open');
+        closeBtn.onclick = () => menu.classList.remove('open');
+    </script>
+
+</body>
+</html>
